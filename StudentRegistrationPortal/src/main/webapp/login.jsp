@@ -1,0 +1,25 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+
+<body background="images/OIP.jpg">
+<%@ include file ="Menu.jsp" %><br>
+    <h2>Login</h2>
+    <form action="LoginServlet" method="post">
+      	
+        <label for="username">Username:</label><br>
+        <input type="text" id="Uid" name="Uid" required><br><br>
+        
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+        
+        <input type="submit" value="Login">
+        
+    </form>
+ 
+</body>
+
+</html>
